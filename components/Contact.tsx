@@ -5,8 +5,8 @@ import { ArrowUpRight, Github, Linkedin, Mail, MapPin } from 'lucide-react'
 
 const channels = [
   { icon: Mail, label: 'Email', value: 'jl2712429@gmail.com', href: 'mailto:jl2712429@gmail.com' },
-  { icon: Linkedin, label: 'LinkedIn', value: '/in/jigneshlad', href: 'https://linkedin.com/in/jigneshlad' },
-  { icon: Github, label: 'GitHub', value: '@jigneshlad', href: 'https://github.com/jigneshlad' },
+  { icon: Linkedin, label: 'LinkedIn', value: '/in/jignesh-lad', href: 'https://www.linkedin.com/in/jignesh-lad/' },
+  { icon: Github, label: 'GitHub', value: '@LadJignesh', href: 'https://github.com/LadJignesh' },
 ]
 
 export default function Contact() {

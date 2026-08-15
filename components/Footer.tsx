@@ -25,8 +25,8 @@ export default function Footer() {
         <nav aria-label="External links">
           <strong>Connect</strong>
           <a href="mailto:jl2712429@gmail.com">Email</a>
-          <a href="https://linkedin.com/in/jigneshlad" target="_blank" rel="noreferrer">LinkedIn <ArrowUpRight size={13} /></a>
-          <a href="https://github.com/jigneshlad" target="_blank" rel="noreferrer">GitHub <ArrowUpRight size={13} /></a>
+          <a href="https://www.linkedin.com/in/jignesh-lad/" target="_blank" rel="noreferrer">LinkedIn <ArrowUpRight size={13} /></a>
+          <a href="https://github.com/LadJignesh" target="_blank" rel="noreferrer">GitHub <ArrowUpRight size={13} /></a>
         </nav>
       </div>
 
