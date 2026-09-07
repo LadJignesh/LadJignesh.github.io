@@ -22,10 +22,10 @@ export default function Contact() {
         >
           <div className="contact-copy">
             <span className="kicker kicker-light">Start a conversation</span>
-            <h2>Have a useful problem worth solving?</h2>
+            <h2>What are you working on?</h2>
             <p>
-              I&apos;m open to thoughtful product roles, focused consulting work, and collaborations
-              where strong engineering can create measurable operational value.
+              Building a product, untangling a workflow, or growing your engineering team?
+              Tell me what you have in mind. I&apos;m open to product roles, consulting, and collaborations.
             </p>
             <a className="button button-white" href="mailto:jl2712429@gmail.com?subject=Project%20enquiry%20for%20Jignesh">
               Email Jignesh <ArrowUpRight size={17} />

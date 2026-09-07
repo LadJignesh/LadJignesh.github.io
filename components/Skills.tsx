@@ -20,11 +20,11 @@ export default function Skills() {
         <motion.div {...enter} className="section-heading split-heading">
           <div>
             <span className="kicker">Capabilities</span>
-            <h2>From product question to dependable delivery.</h2>
+            <h2>The toolkit behind the work.</h2>
           </div>
           <p>
-            Broad enough to build end-to-end. Disciplined enough to choose the smallest stack that
-            makes the product reliable, maintainable, and useful.
+            AI, automation, web, and mobile. I choose the tools around the problem,
+            with an eye on what will be straightforward to run and maintain.
           </p>
         </motion.div>
 

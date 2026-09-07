@@ -1,7 +1,7 @@
 'use client'
 
 import { motion } from 'framer-motion'
-import { ArrowUpRight, CheckCircle2 } from 'lucide-react'
+import { ArrowUpRight, CheckCircle2, Workflow, Bot, Layers3, Smartphone, Wrench } from 'lucide-react'
 import { projects, type Project } from '@/lib/data'
 
 const statusClass: Record<Project['status'], string> = {
@@ -22,13 +22,15 @@ function Status({ value }: { value: Project['status'] }) {
 }
 
 function FeaturedProject({ project, index }: { project: Project; index: number }) {
+  const Icon = { Automation: Workflow, AI: Bot, Platform: Layers3, Mobile: Smartphone, Tool: Wrench }[project.category]
   const content = (
     <>
       <div className="project-topline">
         <span className="project-index">0{index + 1}</span>
         <Status value={project.status} />
       </div>
-      <div className="project-icon" aria-hidden="true">{project.icon}</div>
+      <div className="project-icon" aria-hidden="true"><Icon size={25} /></div>
+      {index === 0 && <div className="project-blueprint" aria-hidden="true"><span>Enquiry</span><i /><span>Intelligence</span><i /><span>Action</span><div className="blueprint-bars"><b /><b /><b /><b /><b /><b /><b /></div></div>}
       <span className="kicker">{project.category}</span>
       <h3>{project.name}</h3>
       <p className="project-tagline">{project.tagline}</p>
@@ -52,10 +54,11 @@ function FeaturedProject({ project, index }: { project: Project; index: number }
 }
 
 function EcosystemProject({ project, index }: { project: Project; index: number }) {
+  const Icon = { Automation: Workflow, AI: Bot, Platform: Layers3, Mobile: Smartphone, Tool: Wrench }[project.category]
   const content = (
     <>
       <div className="ecosystem-card-top">
-        <span className="ecosystem-icon" aria-hidden="true">{project.icon}</span>
+        <span className="ecosystem-icon" aria-hidden="true"><Icon size={20} /></span>
         <Status value={project.status} />
       </div>
       <span className="kicker">{project.category}</span>
@@ -84,11 +87,11 @@ export default function Projects() {
         <motion.div {...enter} className="section-heading split-heading">
           <div>
             <span className="kicker">Selected work</span>
-            <h2>Products designed around the work that matters.</h2>
+            <h2>Real problems.<br />Working products.</h2>
           </div>
           <p>
-            A focused selection showing product thinking, technical breadth, and the ability to carry
-            an idea from ambiguity to a working system.
+            From the FlowOps business platform to a private AI assistant: a look at what I build,
+            how it works, and the problems behind it.
           </p>
         </motion.div>
 
@@ -99,7 +102,7 @@ export default function Projects() {
         <motion.div {...enter} className="ecosystem-heading">
           <div>
             <span className="kicker">Wider ecosystem</span>
-            <h3>More useful systems in development.</h3>
+            <h3>More from the workbench.</h3>
           </div>
           <span>{ecosystem.length.toString().padStart(2, '0')} active product tracks</span>
         </motion.div>

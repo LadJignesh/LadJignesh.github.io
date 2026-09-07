@@ -39,16 +39,16 @@ export default function About() {
       <div className="shell about-layout">
         <motion.div {...enter} className="about-copy">
           <span className="kicker">About the builder</span>
-          <h2>Technical range with a product point of view.</h2>
+          <h2>I connect the product thinking with the engineering.</h2>
           <p className="about-lead">
-            I&apos;m a software engineer and AI product builder based in Ireland. I work across
-            strategy, interface design, engineering, and automation to turn messy operational
-            problems into products people can trust.
+            My work starts with understanding how people get things done. I map the problem,
+            design the experience, and build the software—staying involved through the details
+            that make a product useful every day.
           </p>
           <p>
-            FlowOps.ai is the flagship: a studio and operating platform for practical digital
-            transformation. The wider portfolio is where I explore local AI, enterprise workflows,
-            native mobile experiences, and reliable agent infrastructure.
+            FlowOps.ai is my flagship project, bringing client delivery and business automation
+            together. Alongside it, I explore private AI, enterprise workflows, native mobile apps,
+            and the infrastructure that keeps them running.
           </p>
           <div className="availability"><i /><span>Open to product roles, consulting, and focused collaborations</span></div>
         </motion.div>

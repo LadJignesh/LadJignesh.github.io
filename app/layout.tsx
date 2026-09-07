@@ -18,7 +18,7 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
   return (
     <html lang="en">
       <head>
-        <meta name="theme-color" content="#f7f3ea" />
+        <meta name="theme-color" content="#070b09" />
       </head>
       <body><ClientShell>{children}</ClientShell></body>
     </html>
