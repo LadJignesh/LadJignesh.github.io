@@ -5,22 +5,20 @@ import Projects from '@/components/Projects'
 import Skills from '@/components/Skills'
 import Contact from '@/components/Contact'
 import Footer from '@/components/Footer'
-import MotionExperience from '@/components/MotionExperience'
 
 export default function Home() {
   return (
-    <main>
+    <div id="top">
       <a className="skip-link" href="#main-content">Skip to content</a>
       <Navigation />
-      <MotionExperience />
-      <div id="main-content">
+      <main id="main-content" tabIndex={-1}>
         <Hero />
         <Projects />
         <About />
         <Skills />
         <Contact />
-      </div>
+      </main>
       <Footer />
-    </main>
+    </div>
   )
 }

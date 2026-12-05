@@ -14,20 +14,6 @@ export interface Project {
 
 export const projects: Project[] = [
   {
-    id: 'flowops',
-    name: 'FlowOps.ai',
-    tagline: 'Intelligent Automation for Growing Businesses',
-    description:
-      'Flagship agency platform combining an Irish consultancy website, lead generation, client portal, RBAC operations workspace, and reusable automation delivery library.',
-    tech: ['React', 'Supabase', 'n8n', 'Automation', 'Vite'],
-    category: 'Automation',
-    icon: '⚡',
-    featured: true,
-    status: 'Live',
-    proof: 'Full business journey: acquisition, delivery, operations, and client access.',
-    href: 'https://flowops.ai',
-  },
-  {
     id: 'jarvis',
     name: 'J.A.R.V.I.S',
     tagline: 'Private Local AI Operator for macOS',

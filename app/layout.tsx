@@ -1,26 +1,23 @@
-import type { Metadata } from 'next'
+import type { Metadata, Viewport } from 'next'
 import './globals.css'
-import ClientShell from '@/components/ClientShell'
+
+const title = 'Jignesh Lad | AI Consulting & Engineering'
+const description = 'Jignesh Lad is an Ireland-based software engineer working on AI consulting, workflow automation, and forward-deployed engineering.'
 
 export const metadata: Metadata = {
-  title: 'Jignesh Lad — AI Product Builder & Engineer',
-  description:
-    'Ireland-based product engineer building practical AI systems, automation platforms, web applications, and native mobile products.',
+  title,
+  description,
   authors: [{ name: 'Jignesh Lad' }],
-  openGraph: {
-    title: 'Jignesh Lad — AI Product Builder & Engineer',
-    description: 'Useful technology, thoughtfully built. Explore selected AI, automation, web, and mobile products.',
-    type: 'website',
-  },
+  openGraph: { title, description, type: 'website' },
+  other: { 'page-type': 'service', 'site-kind': 'other' },
 }
+
+export const viewport: Viewport = { themeColor: '#f5f7fb' }
 
 export default function RootLayout({ children }: { children: React.ReactNode }) {
   return (
-    <html lang="en">
-      <head>
-        <meta name="theme-color" content="#070b09" />
-      </head>
-      <body><ClientShell>{children}</ClientShell></body>
+    <html lang="en" data-type="service">
+      <body>{children}</body>
     </html>
   )
 }

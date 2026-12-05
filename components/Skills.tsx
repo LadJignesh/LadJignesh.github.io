@@ -1,51 +1,22 @@
-'use client'
-
-import { motion } from 'framer-motion'
-import { Bot, Boxes, Braces, Smartphone } from 'lucide-react'
 import { skills } from '@/lib/data'
-
-const icons = [Bot, Boxes, Braces, Smartphone]
-
-const enter = {
-  initial: false,
-  whileInView: { opacity: 1, y: 0 },
-  viewport: { once: true, margin: '-60px' },
-  transition: { duration: 0.55 },
-}
 
 export default function Skills() {
   return (
-    <section className="section capabilities-section" id="capabilities">
-      <div className="shell">
-        <motion.div {...enter} className="section-heading split-heading">
-          <div>
-            <span className="kicker">Capabilities</span>
-            <h2>The toolkit behind the work.</h2>
-          </div>
-          <p>
-            AI, automation, web, and mobile. I choose the tools around the problem,
-            with an eye on what will be straightforward to run and maintain.
-          </p>
-        </motion.div>
-
-        <div className="capability-grid">
-          {skills.map((skill, index) => {
-            const Icon = icons[index]
-            return (
-              <motion.article key={skill.category} {...enter} transition={{ duration: 0.5, delay: index * 0.07 }} className="capability-card">
-                <div className="capability-topline">
-                  <span className="capability-icon"><Icon size={21} /></span>
-                  <span>0{index + 1}</span>
-                </div>
-                <h3>{skill.category}</h3>
-                <p>{skill.summary}</p>
-                <ul>
-                  {skill.items.map((item) => <li key={item}>{item}</li>)}
-                </ul>
-              </motion.article>
-            )
-          })}
+    <section className="section capabilities-section" id="capabilities" aria-labelledby="capabilities-title">
+      <div className="shell capabilities-layout">
+        <div className="section-heading">
+          <h2 id="capabilities-title">Capabilities</h2>
+          <p>What I can take on from discovery through delivery.</p>
         </div>
+        <ul className="capability-list">
+          {skills.map(({ category, summary, items }) => (
+            <li key={category}>
+              <h3>{category}</h3>
+              <p>{summary}</p>
+              <p className="tool-list">{items.join(', ')}</p>
+            </li>
+          ))}
+        </ul>
       </div>
     </section>
   )
