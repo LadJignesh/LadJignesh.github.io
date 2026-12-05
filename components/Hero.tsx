@@ -11,11 +11,11 @@ export default function Hero() {
     <section className="hero" aria-labelledby="hero-title">
       <div className="shell hero-layout">
         <div className="hero-copy">
-          <p className="hero-role">AI consulting &amp; engineering <span aria-hidden="true">/</span> Ireland</p>
+          <p className="hero-role">Senior full-stack engineer <span aria-hidden="true">/</span> Sligo, Ireland</p>
           <h1 id="hero-title">I build AI around how your team works.</h1>
           <p className="hero-lead">
-            I&apos;m Jignesh Lad. I work alongside teams to find where work gets stuck, then
-            build AI tools and connect them to the systems people already use.
+            I&apos;m Jignesh Lad. I help small and mid-sized businesses build AI assistants,
+            automate manual work, and connect the tools their teams already use.
           </p>
           <div className="hero-actions">
             <a className="button" href="#contact">Discuss a project <ArrowRight size={18} aria-hidden="true" /></a>

@@ -7,8 +7,8 @@ export default function Contact() {
         <div>
           <h2 id="contact-title">Let&apos;s talk about the work.</h2>
           <p>
-            I&apos;m open to AI consulting, forward-deployed engineering roles, and focused
-            collaborations. Tell me what you&apos;re working on and where you could use a hand.
+            I&apos;m open to AI implementation, workflow automation, and software consulting projects.
+            Tell me what your team does today, which tools you use, and what you want to improve.
           </p>
           <a className="button" href="mailto:jl2712429@gmail.com?subject=Project%20enquiry%20for%20Jignesh">Email me <ArrowRight size={18} aria-hidden="true" /></a>
         </div>

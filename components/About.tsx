@@ -23,7 +23,11 @@ export default function About() {
             I like being close enough to the work to see where a tool helps and where it gets in the way.
             That&apos;s what draws me to forward-deployed engineering.
           </p>
-          <p>I stay involved from the first conversations through the build and handover.</p>
+          <p>
+            I work on financial reconciliation infrastructure as a contract senior software engineer
+            at Fidelity Investments. My background also includes e-commerce pricing and promotions,
+            government self-service applications, and document workflows.
+          </p>
         </div>
         <ol className="approach-steps">
           {steps.map(({ title, description }) => (

@@ -121,7 +121,7 @@ export const skills = [
   {
     category: 'Product engineering',
     summary: 'End-to-end web platforms shaped around real users, data, and business rules.',
-    items: ['React', 'Next.js', 'TypeScript', 'Django', 'PostgreSQL', 'Supabase'],
+    items: ['Java', 'Spring Boot', 'Python', 'Django', 'React', 'Next.js', 'TypeScript', 'PostgreSQL', 'Supabase'],
   },
   {
     category: 'Mobile & delivery',

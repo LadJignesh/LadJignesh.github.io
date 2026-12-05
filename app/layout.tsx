@@ -1,8 +1,8 @@
 import type { Metadata, Viewport } from 'next'
 import './globals.css'
 
-const title = 'Jignesh Lad | AI Consulting & Engineering'
-const description = 'Jignesh Lad is an Ireland-based software engineer working on AI consulting, workflow automation, and forward-deployed engineering.'
+const title = 'Jignesh Lad | Senior Full-Stack Engineer & AI Implementation'
+const description = 'Jignesh Lad is a senior full-stack engineer in Sligo, Ireland, building AI assistants, workflow automations, and business applications for SMEs.'
 
 export const metadata: Metadata = {
   title,
