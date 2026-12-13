@@ -43,12 +43,12 @@ export default function Navigation() {
           aria-controls="primary-nav"
           onClick={() => setOpen(!open)}
         >
-          {open ? <X size={21} aria-hidden="true" /> : <Menu size={21} aria-hidden="true" />}
+          {open ? <X size={16} strokeWidth={1.5} aria-hidden="true" /> : <Menu size={16} strokeWidth={1.5} aria-hidden="true" />}
         </button>
         <nav className={open ? 'primary-nav is-open' : 'primary-nav'} id="primary-nav" aria-label="Primary">
           {links.map(({ href, label }) => (
             <a href={href} key={href} onClick={() => setOpen(false)}>
-              {label}{href === '#contact' && <ArrowUpRight size={15} aria-hidden="true" />}
+              {label}{href === '#contact' && <ArrowUpRight size={16} strokeWidth={1.5} aria-hidden="true" />}
             </a>
           ))}
         </nav>

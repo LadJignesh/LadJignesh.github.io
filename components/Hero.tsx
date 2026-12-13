@@ -1,10 +1,7 @@
-import { ArrowDown, ArrowRight, ArrowUpRight, Files, LockKeyhole, Mic } from 'lucide-react'
+import { ArrowDown, ArrowRight, ArrowUpRight, Search } from 'lucide-react'
+import { remlinks } from '@/lib/data'
 
-const assistantFeatures = [
-  { icon: Mic, title: 'Voice interface', description: 'Ask questions from the macOS desktop' },
-  { icon: Files, title: 'Local context', description: 'Work with files and project context' },
-  { icon: LockKeyhole, title: 'Permission boundaries', description: 'Control what the assistant can do' },
-]
+const iconProps = { size: 16, strokeWidth: 1.5, 'aria-hidden': true } as const
 
 export default function Hero() {
   return (
@@ -12,34 +9,33 @@ export default function Hero() {
       <div className="shell hero-layout">
         <div className="hero-copy">
           <p className="hero-role">Senior full-stack engineer <span aria-hidden="true">/</span> Sligo, Ireland</p>
-          <h1 id="hero-title">I build AI around how your team works.</h1>
+          <h1 id="hero-title">AI assistants and workflow automation for SMEs</h1>
           <p className="hero-lead">
-            I&apos;m Jignesh Lad. I help small and mid-sized businesses build AI assistants,
-            automate manual work, and connect the tools their teams already use.
+            I&apos;m Jignesh Lad. I help small and mid-sized businesses automate manual work
+            and connect AI assistants to the tools their teams already use.
           </p>
           <div className="hero-actions">
-            <a className="button" href="#contact">Discuss a project <ArrowRight size={18} aria-hidden="true" /></a>
-            <a className="text-link" href="#projects">See selected work <ArrowDown size={16} aria-hidden="true" /></a>
+            <a className="button" href="#contact">Discuss a project <ArrowRight {...iconProps} /></a>
+            <a className="text-link" href="#projects">See selected work <ArrowDown {...iconProps} /></a>
           </div>
         </div>
 
-        <aside className="workflow" aria-labelledby="workflow-title">
-          <div className="workflow-heading">
-            <div>
-              <p>Local AI assistant for macOS</p>
-              <h2 id="workflow-title">J.A.R.V.I.S</h2>
-            </div>
-            <span className="workflow-status">In progress</span>
+        <aside className="project-preview" aria-labelledby="preview-title">
+          <div className="preview-heading">
+            <h2 id="preview-title">{remlinks.name}</h2>
+            <p>Find the link you remember</p>
           </div>
-          <ul className="workflow-steps">
-            {assistantFeatures.map(({ icon: Icon, title, description }) => (
-              <li key={title}>
-                <span className="workflow-icon"><Icon size={20} aria-hidden="true" /></span>
-                <div><strong>{title}</strong><p>{description}</p></div>
-              </li>
-            ))}
-          </ul>
-          <a className="workflow-link" href="#jarvis">Inside the J.A.R.V.I.S build <ArrowUpRight size={16} aria-hidden="true" /></a>
+          <div className="preview-window">
+            <p className="preview-toolbar">Example search</p>
+            <div className="preview-content">
+              <p className="preview-query"><Search {...iconProps} /> hand-drawn diagrams</p>
+              <div className="preview-result">
+                <p><strong>Excalidraw</strong> <span>excalidraw.com</span></p>
+                <p>Sketch diagrams, flowcharts, and wireframes on a shared whiteboard.</p>
+              </div>
+            </div>
+          </div>
+          <a className="text-link" href={`#${remlinks.id}`}>Inside the {remlinks.name} build <ArrowUpRight {...iconProps} /></a>
         </aside>
       </div>
     </section>

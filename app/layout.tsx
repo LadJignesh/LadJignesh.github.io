@@ -12,7 +12,7 @@ export const metadata: Metadata = {
   other: { 'page-type': 'service', 'site-kind': 'other' },
 }
 
-export const viewport: Viewport = { themeColor: '#f5f7fb' }
+export const viewport: Viewport = { themeColor: '#f7f5ef' }
 
 export default function RootLayout({ children }: { children: React.ReactNode }) {
   return (

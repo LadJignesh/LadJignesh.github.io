@@ -1,110 +1,30 @@
-export interface Project {
+interface Project {
   id: string
   name: string
   tagline: string
-  description: string
-  tech: string[]
-  category: 'AI' | 'Automation' | 'Mobile' | 'Platform' | 'Tool'
-  icon: string
-  featured: boolean
-  status: 'Live' | 'In Progress' | 'Beta'
-  proof: string
   href?: string
+  caseStudy?: {
+    problem: string
+    implementation: string
+    tech: string[]
+  }
 }
 
+export const remlinks = {
+  id: 'remlinks',
+  name: 'Remlinks',
+  tagline: 'A searchable directory for websites and public GitHub repositories',
+  href: 'https://remlinks.vercel.app/',
+  caseStudy: {
+    problem: 'You remember what a tool did or what it looked like, but you can’t recall its name or URL.',
+    implementation: 'I built a directory that combines keyword search with semantic matching. People can submit links or report issues without an account, and new listings pass through automated checks or review before publication.',
+    tech: ['Next.js', 'TypeScript', 'PostgreSQL', 'pgvector', 'Vercel'],
+  },
+} satisfies Project
+
 export const projects: Project[] = [
-  {
-    id: 'jarvis',
-    name: 'J.A.R.V.I.S',
-    tagline: 'Private Local AI Operator for macOS',
-    description:
-      'Electron-based local assistant with voice, memory, project intelligence, guarded webpage reading, file Q&A, private finance tools, and controlled automation missions.',
-    tech: ['Electron', 'TypeScript', 'React', 'Local AI', 'SQLite'],
-    category: 'AI',
-    icon: '◉',
-    featured: true,
-    status: 'In Progress',
-    proof: 'Local-first AI with explicit permissions, private data, and controlled actions.',
-  },
-  {
-    id: 'hr-platform',
-    name: 'HR Platform',
-    tagline: 'Multi-tenant Enterprise HR Management',
-    description:
-      'Ireland-focused Django HR system covering recruitment, onboarding, leave, payroll, time records, performance, documents, and employment-compliance workflows.',
-    tech: ['Django', 'Next.js', 'PostgreSQL', 'Celery', 'REST API'],
-    category: 'Platform',
-    icon: '👥',
-    featured: true,
-    status: 'Beta',
-    proof: 'Complex multi-tenant workflows shaped into one coherent operational product.',
-  },
-  {
-    id: 'europe-roadbook',
-    name: 'Europe Roadbook',
-    tagline: 'An Interactive 56-Day Journey Planner',
-    description:
-      'A research-led, map-driven eight-week route from Amsterdam to Rome with daily pacing, scenic drive chapters, food notes, hotel collaboration planning, and seasonal alternatives.',
-    tech: ['Next.js', 'TypeScript', 'Interactive SVG', 'UX Research', 'GitHub Pages'],
-    category: 'Platform',
-    icon: '◌',
-    featured: false,
-    status: 'Live',
-    proof: 'Complex multi-country planning turned into a clear, explorable travel roadbook.',
-    href: 'https://ladjignesh.github.io/europe-roadbook/',
-  },
-  {
-    id: 'travel-buddy',
-    name: 'TravelBuddy',
-    tagline: 'iPhone-First AI Travel Companion',
-    description:
-      'iOS travel companion with a secure document wallet, itinerary management, trip-readiness scoring, biometric entry gating, and CloudKit sync. Swift-native.',
-    tech: ['Swift', 'SwiftUI', 'CloudKit', 'Vision', 'LocalAuthentication'],
-    category: 'Mobile',
-    icon: '✈️',
-    featured: false,
-    status: 'In Progress',
-    proof: 'A focused native experience built around security and trip readiness.',
-  },
-  {
-    id: 'daily-tracker',
-    name: 'Chore Champions',
-    tagline: 'Shared Household Routines and Wellness',
-    description:
-      'Gamified household coordination for routines, chores, groceries, shared expenses, hydration, activity, and family progress.',
-    tech: ['Next.js', 'TypeScript', 'MongoDB', 'React', 'PWA'],
-    category: 'Platform',
-    icon: '✓',
-    featured: false,
-    status: 'In Progress',
-    proof: 'Shared household complexity reduced to calm, repeatable routines.',
-  },
-  {
-    id: 'openclaw',
-    name: 'OpenClaw Operations',
-    tagline: 'Cost-Aware Agent Infrastructure',
-    description:
-      'Operationally hardened agent deployment with smart model routing, usage and cost controls, health monitoring, rate limiting, redaction, backups, and recovery tooling.',
-    tech: ['Node.js', 'Railway', 'Docker', 'AI Routing', 'Observability'],
-    category: 'AI',
-    icon: '↗',
-    featured: false,
-    status: 'Beta',
-    proof: 'Agent infrastructure designed for cost visibility and operational recovery.',
-  },
-  {
-    id: 'appointment-booking',
-    name: 'Appointment Booking',
-    tagline: 'Payment-Aware Consultation Scheduling',
-    description:
-      'Full-stack booking foundation with availability, reminders, video meetings, Razorpay order verification, and expiring pending reservations.',
-    tech: ['React', 'Express', 'MongoDB', 'Razorpay', 'Jitsi'],
-    category: 'Platform',
-    icon: '◇',
-    featured: false,
-    status: 'Beta',
-    proof: 'A reliable booking flow that accounts for payments and reservation expiry.',
-  },
+  remlinks,
+  { id: 'daybreak', name: 'Daybreak', tagline: 'Local macOS application' },
 ]
 
 export const skills = [
