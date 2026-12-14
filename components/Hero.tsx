@@ -28,10 +28,10 @@ export default function Hero() {
           <div className="preview-window">
             <p className="preview-toolbar">Example search</p>
             <div className="preview-content">
-              <p className="preview-query"><Search {...iconProps} /> hand-drawn diagrams</p>
+              <p className="preview-query"><Search {...iconProps} /> Compress a PDF</p>
               <div className="preview-result">
-                <p><strong>Excalidraw</strong> <span>excalidraw.com</span></p>
-                <p>Sketch diagrams, flowcharts, and wireframes on a shared whiteboard.</p>
+                <p><strong>PDF24 Tools</strong> <span>tools.pdf24.org</span></p>
+                <p>Compress PDFs for email, merge or split pages, and make scans searchable.</p>
               </div>
             </div>
           </div>
