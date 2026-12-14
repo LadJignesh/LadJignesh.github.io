@@ -35,26 +35,3 @@ export const projects: Project[] = [
     },
   },
 ]
-
-export const skills = [
-  {
-    category: 'AI product systems',
-    summary: 'Grounded, useful AI experiences with deliberate privacy and control boundaries.',
-    items: ['RAG', 'OpenAI API', 'Local AI', 'Vector search', 'Evaluation', 'Guardrails'],
-  },
-  {
-    category: 'Automation & operations',
-    summary: 'Connected workflows that remove repeat work without hiding important decisions.',
-    items: ['n8n', 'Workflow design', 'Webhooks', 'Celery', 'Redis', 'Integrations'],
-  },
-  {
-    category: 'Product engineering',
-    summary: 'End-to-end web platforms shaped around real users, data, and business rules.',
-    items: ['Java', 'Spring Boot', 'Python', 'Django', 'React', 'Next.js', 'TypeScript', 'PostgreSQL', 'Supabase'],
-  },
-  {
-    category: 'Mobile & delivery',
-    summary: 'Native experiences and dependable delivery infrastructure from build to operation.',
-    items: ['SwiftUI', 'CloudKit', 'Docker', 'Railway', 'Vercel', 'GitHub Actions'],
-  },
-]

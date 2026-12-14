@@ -13,9 +13,9 @@ export default function Home() {
       <Navigation />
       <main id="main-content" tabIndex={-1}>
         <Hero />
+        <Skills />
         <Projects />
         <About />
-        <Skills />
         <Contact />
       </main>
       <Footer />

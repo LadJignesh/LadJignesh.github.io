@@ -8,7 +8,7 @@ const steps = [
     description: 'Pick a specific job, connect it to the systems already in use, and agree with the team on what a good result looks like.',
   },
   {
-    title: 'Make it operable',
+    title: 'Prepare for launch',
     description: 'Set permissions, give people a way to review or override actions, and make failures visible so the team can recover.',
   },
 ]
@@ -20,8 +20,7 @@ export default function About() {
         <div>
           <h2 id="about-title">How I work</h2>
           <p className="section-lead">
-            I like being close enough to the work to see where a tool helps and where it gets in the way.
-            That&apos;s what draws me to forward-deployed engineering.
+            My approach comes from forward-deployed engineering. I work alongside your team, from the first walkthrough to the day they start using the software.
           </p>
           <p>
             I work on financial reconciliation infrastructure as a contract senior software engineer

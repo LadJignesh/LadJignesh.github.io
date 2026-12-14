@@ -4,9 +4,9 @@ import { useEffect, useRef, useState } from 'react'
 import { ArrowUpRight, Menu, X } from 'lucide-react'
 
 const links = [
+  { href: '#capabilities', label: 'Services' },
   { href: '#projects', label: 'Work' },
   { href: '#about', label: 'Approach' },
-  { href: '#capabilities', label: 'Capabilities' },
   { href: '#contact', label: 'Contact' },
 ]
 
